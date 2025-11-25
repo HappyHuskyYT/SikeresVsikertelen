@@ -1,0 +1,111 @@
+body{
+    background-color: white;
+    max-width: 800px;
+    color: darkslateblue;
+    margin: auto;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:
+    "header header header"
+    "article article article"
+    "section section section";
+}
+
+header{
+    grid-area: header;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-areas: 
+    "a b b";
+}
+
+article{
+    grid-area: article;
+    text-align: justify;
+}
+
+section{
+    grid-area: section;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: 
+    "c d e";
+}
+
+
+.a{
+    grid-area: a;
+}
+
+.b{
+    grid-area: b;
+    text-align: center;
+}
+
+.c{
+    grid-area: c;
+    background-color: darksalmon;
+    border: darkred;
+    box-shadow: 3px 3px darkred;
+    border-style: outset;
+    border-radius: 10px;
+    color: red;
+}
+
+.d{
+    grid-area: d;
+}
+
+.e{
+    grid-area: e;
+    background-color: lightgreen;
+    border: darkgreen;
+    box-shadow: 3px 3px darkgreen;
+    border-style: outset;
+    border-radius: 10px;
+    color: green
+}
+
+h3{
+    text-align: center;
+}
+
+.c>ul>li{
+    list-style: url(icon_bad.png);
+}
+
+.e>ul>li{
+    list-style: url(icon_good.png);
+}
+
+.kep1{
+    float: left;
+}
+
+article>h3{
+    text-align: left;
+}
+
+.nyil{
+    max-width: 220px;
+    padding-top: 150px;
+    padding-left: 38px;
+}
+
+.ferde{
+    border-style: double;
+    border-color: yellow;
+    background-color: darkblue;
+    color: yellow;
+    width: 300px;
+    height: 60px;
+    transform: translate(-15px, 0) rotate(20deg);
+    text-align: center;
+    margin-right: -20px;
+    padding: 10px;
+}
